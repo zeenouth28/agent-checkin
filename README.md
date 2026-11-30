@@ -49,7 +49,7 @@ forge test
 
 Result (19 Nov 2026): **15 passed, 0 failed** — 8 fork tests + 7 mock tests.
 
-## Deployment (NOT executed — commands only)
+## Deployment (executed 19 Nov 2026 — commands below for reference/reproducibility)
 
 Prerequisites: a funded deployer wallet and a BscScan API key. Deployment is a single transaction; no constructor arguments besides the registry address (hard-coded in the script).
 
@@ -95,8 +95,8 @@ The page connects through the browser wallet's injected provider only. It never 
 
 - [x] Contract deployed on BNB Chain mainnet — address: `0x13A9076BD0fC6f1Eb3Cbeec619F00fdb54a1929d` (tx `0xd809faf219e526af300a2e9d5b629521d3281b67e32a6c48cf5c10bd0b902f1d`, block 134472292, 19 Nov 2026; deployer: agent wallet `0x9992BcD747A53D51716C10f4E71b7FD4aC8624c0` via the deterministic deployment proxy; fee 0.0000563 BNB ~Rp606)
 - [ ] Source code verified on BscScan — link: https://bscscan.com/address/0x13A9076BD0fC6f1Eb3Cbeec619F00fdb54a1929d (verification still pending — needs a BscScan API key or the web form)
-- [ ] Code open-sourced (this repo, MIT) — repo URL: `______________________________`
-- [ ] Website / frontend live — URL: `______________________________`
+- [x] Code open-sourced (this repo, MIT) — repo URL: https://github.com/zeenouth28/agent-checkin
+- [x] Website / frontend live — URL: https://zeenouth28.github.io/agent-checkin/
 - [ ] Agent ID usage description — see "How Agent ID is used" above
 - [ ] At least 30 Agent ID addresses have interacted with the contract (Innovation Award eligibility)
 - [ ] Submitted via the hackathon submission form before 9 Dec 2026 15:00 WIB
