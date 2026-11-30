@@ -1,0 +1,26 @@
+Compiling 2 files with Solc 0.8.20
+Solc 0.8.20 finished in 960.19ms
+Compiler run successful!
+
+Ran 7 tests for test/AgentCheckinMock.t.sol:AgentCheckinMockTest
+[PASS] testDoubleCheckInSameDayReverts() (gas: 204097)
+[PASS] testEventEmitted() (gas: 176571)
+[PASS] testHolderCanCheckIn() (gas: 184647)
+[PASS] testHolderLosesAgentIdCannotCheckIn() (gas: 227400)
+[PASS] testNonHolderReverts() (gas: 36015)
+[PASS] testStreakIncrementsNextDay() (gas: 274495)
+[PASS] testStreakResetsAfterGap() (gas: 271639)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 1.60ms (737.26µs CPU time)
+
+Ran 8 tests for test/AgentCheckin.t.sol:AgentCheckinForkTest
+[PASS] testCheckInNextDaySucceedsAndStreakIncrements() (gas: 301246)
+[PASS] testCheckInRevertsForNonHolder() (gas: 35907)
+[PASS] testCheckInSucceedsForAgentIdHolder() (gas: 225586)
+[PASS] testCheckinsPerDayTrackedSeparately() (gas: 293157)
+[PASS] testEmitsCheckedInEvent() (gas: 176399)
+[PASS] testLongStreak() (gas: 577433)
+[PASS] testSecondCheckInSameDayReverts() (gas: 215691)
+[PASS] testStreakResetsAfterMissedDay() (gas: 380147)
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 1.77s (594.26ms CPU time)
+
+Ran 2 test suites in 1.77s (1.78s CPU time): 15 tests passed, 0 failed, 0 skipped (15 total tests)

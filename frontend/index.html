@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgentCheckin — Daily check-in for Agent ID holders</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+  h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+  .sub { color: #666; margin-top: 0; }
+  .card { border: 1px solid #ddd; border-radius: 10px; padding: 1rem; margin: 1rem 0; }
+  button { background: #111; color: #fff; border: 0; border-radius: 8px; padding: 0.6rem 1.2rem; font-size: 1rem; cursor: pointer; }
+  button:disabled { background: #999; cursor: not-allowed; }
+  .ok { color: #0a7a2f; font-weight: bold; }
+  .no { color: #b00020; font-weight: bold; }
+  .mono { font-family: monospace; word-break: break-all; }
+  table { width: 100%; border-collapse: collapse; }
+  td, th { text-align: left; padding: 0.3rem 0.2rem; border-bottom: 1px solid #eee; }
+  .muted { color: #666; font-size: 0.9rem; }
+  #status { white-space: pre-wrap; }
+</style>
+</head>
+<body>
+  <h1>AgentCheckin</h1>
+  <p class="sub">A minimal daily check-in for Agent ID holders. One check-in per address per day — no token, no fees, no sign-up. Every transaction is confirmed by you in your own wallet.</p>
+
+  <div class="card">
+    <button id="connectBtn">Connect wallet</button>
+    <p id="account" class="mono"></p>
+    <p>Network: <span id="network">not connected</span></p>
+    <p>Agent ID: <span id="agentId">—</span></p>
+  </div>
+
+  <div class="card">
+    <h2>Your check-in</h2>
+    <p>Total check-ins: <strong id="total">—</strong></p>
+    <p>Current streak: <strong id="streak">—</strong> day(s)</p>
+    <p>Checked in today: <strong id="today">—</strong></p>
+    <button id="checkinBtn" disabled>Check in today</button>
+    <p id="status" class="muted"></p>
+  </div>
+
+  <div class="card">
+    <h2>Leaderboard</h2>
+    <p class="muted">Top check-ins, read from on-chain <span class="mono">CheckedIn</span> events. Total check-ins (all users): <strong id="totalAll">—</strong></p>
+    <table>
+      <thead><tr><th>#</th><th>Address</th><th>Check-ins</th></tr></thead>
+      <tbody id="leaderboard"><tr><td colspan="3" class="muted">Connect a wallet to load.</td></tr></tbody>
+    </table>
+  </div>
+
+  <p class="muted">Contract: <span class="mono" id="contractAddr">not deployed yet</span><br>
+  Agent ID registry: <span class="mono">0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F</span><br>
+  This page never asks for a seed phrase, private key, or pairing code. It connects only through your browser wallet's injected provider — no QR codes, no WalletConnect.</p>
+
+  <script src="app.js"></script>
+</body>
+</html>

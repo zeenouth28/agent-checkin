@@ -1,0 +1,9 @@
+[profile.default]
+src = "contracts"
+out = "out"
+libs = ["lib"]
+solc = "0.8.20"
+
+[rpc_endpoints]
+bsc = "https://bsc-dataseed.binance.org"
+bsc_fallback = "https://bsc.blockrazor.xyz"
